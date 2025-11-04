@@ -31,25 +31,22 @@ projeto1/
 Banco: **projeto1**  
 
 ### Tabela `clientes`
-```sql
+````
 CREATE TABLE clientes (
     id INT AUTO_INCREMENT PRIMARY KEY,
     cliente VARCHAR(100) NOT NULL,
     cidade VARCHAR(50),
     estado VARCHAR(2)
 );
-
 Tabela produtos
 CREATE TABLE produtos (
     id INT AUTO_INCREMENT PRIMARY KEY,
     nome VARCHAR(100) NOT NULL,
     preco DECIMAL(10,2) NOT NULL
 );
-
 Arquivo banco.sql contém criação do banco, tabelas e dados de exemplo.
 
 Como rodar
-
 Instale XAMPP ou outro servidor com PHP/MySQL.
 
 Copie a pasta projeto1 para C:\xampp\htdocs\.
